@@ -1,0 +1,14 @@
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/bin/Release/net10.0/DotNetDebugging
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/bin/Release/net10.0/DotNetDebugging.deps.json
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/bin/Release/net10.0/DotNetDebugging.runtimeconfig.json
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/bin/Release/net10.0/DotNetDebugging.dll
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/bin/Release/net10.0/DotNetDebugging.pdb
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.AssemblyInfoInputs.cache
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.AssemblyInfo.cs
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.csproj.CoreCompileInputs.cache
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.dll
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/refint/DotNetDebugging.dll
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.pdb
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/DotNetDebugging.genruntimeconfig.cache
+/Users/pc/Documents/Software Development courses/CSE325/DotNetDebugging/obj/Release/net10.0/ref/DotNetDebugging.dll
