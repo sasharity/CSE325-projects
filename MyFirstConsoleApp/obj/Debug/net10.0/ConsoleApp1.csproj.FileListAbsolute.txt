@@ -1,0 +1,15 @@
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/bin/Debug/net10.0/ConsoleApp1
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/bin/Debug/net10.0/ConsoleApp1.deps.json
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/bin/Debug/net10.0/ConsoleApp1.runtimeconfig.json
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/bin/Debug/net10.0/ConsoleApp1.dll
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/bin/Debug/net10.0/ConsoleApp1.pdb
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.AssemblyInfoInputs.cache
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.AssemblyInfo.cs
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.csproj.CoreCompileInputs.cache
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.sourcelink.json
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.dll
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/refint/ConsoleApp1.dll
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.pdb
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ConsoleApp1.genruntimeconfig.cache
+/Users/pc/Documents/Software Development courses/CSE325/MyFirstConsoleApp/obj/Debug/net10.0/ref/ConsoleApp1.dll

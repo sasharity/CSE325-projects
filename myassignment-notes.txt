@@ -1,0 +1,25 @@
+Assignment Notes
+
+Add at least one additional record to the Create a web API with ASP.NET Core controllers module in the Pizzas List.
+
+I added:
+- Id: 3
+- Name: Chicken
+- IsGlutenFree: false
+
+The API testing results are:
+
+- GET /pizza - 200 OK
+- POST /pizza - 201 Created
+- PUT /pizza/4 - 204 No Content
+- DELETE /pizza/4 - 204 No Content
+
+Add an additional function to the Work with files and directories in a .NET app module that generates a sales summary report file. The file should contain simple text that shows the actual sales total from the file and a detailed report of each file's total sales.
+
+I added `GenerateSalesSummaryReport()` function to Program.cs.
+
+The function does the following:
+a. Calculates the grand total of all sales files
+b. Creates a formatted report using StringBuilder
+c. Lists each file and its total sales
+d. Writes the report to "sales-summary.txt"
